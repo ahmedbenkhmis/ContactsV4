@@ -37,7 +37,7 @@ précédentes un écran de **préférences**, l'affichage de la position d'un co
 | Persistance | SQLite native (`SQLiteOpenHelper`), DAO sans Room |
 | Cartographie | Google Maps SDK for Android (play-services-maps 18.2.0) |
 | Préférences | AndroidX Preference (`PreferenceFragmentCompat`) |
-| Build | Gradle 9.9.2 (Android Gradle Plugin 9.5.3), Kotlin DSL |
+| Build | Gradle 9.9.2 (Android Gradle Plugin 9.4.1), Kotlin DSL |
 
 ## Prérequis
 
