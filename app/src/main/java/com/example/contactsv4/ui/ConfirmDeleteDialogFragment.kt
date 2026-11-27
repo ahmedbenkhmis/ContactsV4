@@ -2,7 +2,6 @@ package com.example.contactsv4.ui
 
 import android.app.Dialog
 import android.os.Bundle
-import androidx.core.os.bundleOf
 import androidx.fragment.app.DialogFragment
 import androidx.fragment.app.setFragmentResult
 import com.example.contactsv4.R
@@ -22,7 +21,7 @@ class ConfirmDeleteDialogFragment : DialogFragment() {
             .setMessage(R.string.dialog_supprimer_message)
             .setNegativeButton(R.string.btn_annuler, null)
             .setPositiveButton(R.string.btn_supprimer) { _, _ ->
-                setFragmentResult(REQUEST_KEY, bundleOf(KEY_CONFIRMED to true))
+                setFragmentResult(REQUEST_KEY, Bundle().apply { putBoolean(KEY_CONFIRMED, true) })
             }
             .create()
 

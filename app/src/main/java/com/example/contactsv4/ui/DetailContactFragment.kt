@@ -7,7 +7,6 @@ import android.view.View
 import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.content.FileProvider
-import androidx.core.os.bundleOf
 import androidx.core.view.isVisible
 import androidx.core.widget.doOnTextChanged
 import androidx.fragment.app.Fragment
@@ -347,7 +346,7 @@ class DetailContactFragment : Fragment(R.layout.fragment_detail_contact) {
 
         /** L'identifiant du contact voyage dans un Bundle (0 = création). */
         fun newInstance(contactId: Long) = DetailContactFragment().apply {
-            arguments = bundleOf(ARG_CONTACT_ID to contactId)
+            arguments = Bundle().apply { putLong(ARG_CONTACT_ID, contactId) }
         }
     }
 }

@@ -21,25 +21,28 @@ précédentes un écran de **préférences**, l'affichage de la position d'un co
 - **Préférences utilisateur** : taille de police, couleur d'affichage et bouton « Appeler » dans la
   liste (enregistrées dans les `SharedPreferences`).
 - **Google Maps** : marqueur sur la position GPS du contact (lorsqu'elle est renseignée).
+- **Interface personnalisée** : palette Material 3 teal/bleu, cartes arrondies et barre
+  d'application aux couleurs de la marque.
 - **6 contacts de démonstration** insérés automatiquement au premier lancement.
 
 ## Stack technique
 
 | Élément | Technologie |
 | --- | --- |
-| Langage | Kotlin 1.9.24 (JVM 17) |
-| Android | SDK 34 (minSdk 24, targetSdk 34) |
+| Langage | Kotlin (compilation intégrée à AGP 9, JVM 17) |
+| Android | compileSdk 37 (minSdk 24, targetSdk 34) |
 | Interface | XML + ViewBinding, Material Components |
 | Architecture | Une `MainActivity`, plusieurs fragments, `ViewModel` + `LiveData` |
 | Asynchronisme | Coroutines Kotlin (`Dispatchers.IO`) |
 | Persistance | SQLite native (`SQLiteOpenHelper`), DAO sans Room |
 | Cartographie | Google Maps SDK for Android (play-services-maps 18.2.0) |
 | Préférences | AndroidX Preference (`PreferenceFragmentCompat`) |
-| Build | Gradle 8.5.2 (Android Gradle Plugin), Kotlin DSL |
+| Build | Gradle 9.9.2 (Android Gradle Plugin 9.5.3), Kotlin DSL |
 
 ## Prérequis
 
-- **Android Studio** Koala ou plus récent, avec le SDK Android 34 installé.
+- **Android Studio** Koala ou plus récent, avec le SDK Android 37 installé (Gradle le
+  télécharge automatiquement si nécessaire).
 - Un **émulateur** (avec Google Play pour afficher la carte) ou un appareil physique.
 - Une **clé d'API Google Maps** (facultative : sans elle, tout fonctionne sauf les tuiles de la
   carte, qui apparaissent en gris).

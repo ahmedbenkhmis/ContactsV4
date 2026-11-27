@@ -2,7 +2,6 @@ package com.example.contactsv4.ui
 
 import android.os.Bundle
 import android.view.View
-import androidx.core.os.bundleOf
 import androidx.core.view.isVisible
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.activityViewModels
@@ -80,7 +79,7 @@ class CarteContactFragment : Fragment(R.layout.fragment_carte_contact) {
         private const val ARG_CONTACT_ID = "contact_id"
 
         fun newInstance(contactId: Long) = CarteContactFragment().apply {
-            arguments = bundleOf(ARG_CONTACT_ID to contactId)
+            arguments = Bundle().apply { putLong(ARG_CONTACT_ID, contactId) }
         }
     }
 }

@@ -99,7 +99,7 @@ class ContactViewModel(application: Application) : AndroidViewModel(application)
 
     // ---------------------------------------------------------------- écritures
 
-    private class Outcome(val success: Boolean, @StringRes val message: Int)
+    private class Outcome(val success: Boolean, @param:StringRes val message: Int)
 
     private val _events = Channel<UiEvent>(Channel.BUFFERED)
     val events = _events.receiveAsFlow()

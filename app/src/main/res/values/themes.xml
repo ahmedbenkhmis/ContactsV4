@@ -1,9 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Thème CLAIR uniquement (pas de dossier values-night) :
-         les couleurs de texte proposées (noir, bleu, vert, rouge, violet) restent ainsi
-         toujours lisibles, même si l'appareil est en mode sombre. -->
-    <style name="Theme.ContactsV4" parent="Theme.Material3.Light.NoActionBar" />
+    <!-- Thème CLAIR avec une palette personnalisée (pas de values-night) :
+         les couleurs de texte proposées dans les préférences (noir, bleu, vert, rouge,
+         violet) restent ainsi toujours lisibles, même en mode sombre du système. -->
+    <style name="Theme.ContactsV4" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorOnPrimary">@color/brand_on_primary</item>
+        <item name="colorPrimaryContainer">@color/brand_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/brand_on_primary_container</item>
+        <item name="colorSecondary">@color/brand_secondary</item>
+        <item name="colorOnSecondary">@color/brand_on_primary</item>
+        <item name="colorSecondaryContainer">@color/brand_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/brand_on_primary_container</item>
+        <item name="android:colorBackground">@color/app_background</item>
+        <item name="colorSurface">@color/app_surface</item>
+        <item name="android:statusBarColor">@color/brand_primary</item>
+    </style>
+
+    <!-- Barre d'application aux couleurs de la marque -->
+    <style name="Widget.ContactsV4.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/brand_primary</item>
+        <item name="titleTextColor">@color/brand_on_primary</item>
+        <item name="subtitleTextColor">@color/brand_on_primary</item>
+        <item name="actionMenuTextColor">@color/brand_on_primary</item>
+        <item name="colorControlNormal">@color/brand_on_primary</item>
+        <item name="navigationIconTint">@color/brand_on_primary</item>
+    </style>
 
     <!-- Photo ronde -->
     <style name="CircleImage">

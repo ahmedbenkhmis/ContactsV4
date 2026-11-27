@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette de la marque : teal profond + bleu d'accent -->
+    <color name="brand_primary">#0F766E</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#CCFBF1</color>
+    <color name="brand_on_primary_container">#134E4A</color>
+    <color name="brand_secondary">#1D4ED8</color>
+    <color name="brand_secondary_container">#DBEAFE</color>
+
+    <!-- Fonds -->
+    <color name="app_background">#F6F8FA</color>
+    <color name="app_surface">#FFFFFF</color>
+    <color name="item_stroke">#DDE5EC</color>
+</resources>
