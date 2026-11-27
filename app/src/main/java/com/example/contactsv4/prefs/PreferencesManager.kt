@@ -1,7 +1,9 @@
 package com.example.contactsv4.prefs
 
 import android.content.Context
+import android.content.res.Configuration
 import android.graphics.Color
+import androidx.core.graphics.ColorUtils
 import androidx.preference.PreferenceManager
 
 /**
@@ -21,13 +23,21 @@ class PreferencesManager(context: Context) {
         val appelDepuisListe: Boolean
     )
 
-    private val prefs = PreferenceManager.getDefaultSharedPreferences(context.applicationContext)
+    private val prefsContext = context.applicationContext
+    private val prefs = PreferenceManager.getDefaultSharedPreferences(prefsContext)
 
     fun read(): DisplayPrefs = DisplayPrefs(
         tailleSp = readTailleSp(),
-        couleur = readCouleur(),
+        // En thème sombre, les couleurs foncées du panneau de préférences seraient lisibles
+        // sur un fond sombre : on les éclaircit uniquement pour l'affichage.
+        couleur = if (isNightMode()) ColorUtils.blendARGB(readCouleur(), Color.WHITE, 0.6f)
+                  else readCouleur(),
         appelDepuisListe = prefs.getBoolean(KEY_APPEL_LISTE, DEFAULT_APPEL_LISTE)
     )
+
+    private fun isNightMode(): Boolean =
+        (prefsContext.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
+            Configuration.UI_MODE_NIGHT_YES
 
     private fun readTailleSp(): Float =
         prefs.getString(KEY_TAILLE, DEFAULT_TAILLE)?.toFloatOrNull() ?: DEFAULT_TAILLE.toFloat()

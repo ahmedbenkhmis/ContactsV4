@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Variantes sombres : mêmes noms, donc le thème et les layouts n'ont pas à changer. -->
+    <color name="brand_primary">#0B4F4A</color>
+    <color name="brand_primary_container">#1B4F49</color>
+    <color name="brand_secondary">#8AB4F8</color>
+    <color name="brand_secondary_container">#1B3A5C</color>
+    <color name="app_background">#121212</color>
+    <color name="app_surface">#1E1E1E</color>
+    <color name="item_stroke">#3A3A3A</color>
+</resources>

@@ -57,6 +57,7 @@ class ContactAdapter(
             // Téléphone : taille des préférences (couleur par défaut du thème)
             b.textTelephone.text = contact.telephone
             b.textTelephone.setTextSize(TypedValue.COMPLEX_UNIT_SP, prefs.tailleSp)
+            b.textTelephone.setTextColor(prefs.couleur)
 
             val taillePhoto = (48 * b.root.resources.displayMetrics.density).toInt()
             PhotoLoader.load(scope, b.imagePhoto, contact.photoUri, taillePhoto)

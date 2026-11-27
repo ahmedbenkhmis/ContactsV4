@@ -156,6 +156,7 @@ class DetailContactFragment : Fragment(R.layout.fragment_detail_contact) {
         }
         binding.editNom.setTextColor(prefs.couleur)
         binding.editPrenom.setTextColor(prefs.couleur)
+        binding.editTelephone.setTextColor(prefs.couleur)
     }
 
     private fun clearErrorsWhileTyping() {

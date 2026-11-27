@@ -2,9 +2,11 @@ package com.example.contactsv4.ui
 
 import android.os.Bundle
 import android.view.View
+import androidx.annotation.StringRes
 import androidx.core.view.isVisible
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.activityViewModels
+import com.example.contactsv4.BuildConfig
 import com.example.contactsv4.R
 import com.example.contactsv4.data.Contact
 import com.example.contactsv4.databinding.FragmentCarteContactBinding
@@ -47,12 +49,19 @@ class CarteContactFragment : Fragment(R.layout.fragment_carte_contact) {
         }
     }
 
-    private fun showNoPositionMessage() {
+    private fun showNoPositionMessage() = showMessage(R.string.carte_aucune_position)
+
+    private fun showMessage(@StringRes message: Int) {
         binding.map.isVisible = false
+        binding.textMessageCarte.setText(message)
         binding.textMessageCarte.isVisible = true
     }
 
     private fun showMap(contact: Contact) {
+        if (!BuildConfig.HAS_MAPS_KEY) {
+            showMessage(R.string.carte_sans_cle)
+            return
+        }
         binding.textMessageCarte.isVisible = false
         binding.map.isVisible = true
 

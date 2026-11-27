@@ -73,6 +73,7 @@
 
     <!-- Carte -->
     <string name="carte_aucune_position">Aucune position valide n’est enregistrée pour ce contact.\n\nRenseignez une latitude (-90 à 90) et une longitude (-180 à 180) dans la fiche, puis enregistrez.</string>
+    <string name="carte_sans_cle">La carte ne peut pas s’afficher : aucune clé Google Maps n’est configurée.\n\nAjoutez MAPS_API_KEY=votre_cle dans local.properties (fichier non versionné), puis relancez l’application.</string>
 
     <!-- Préférences -->
     <string name="pref_categorie_affichage">Affichage</string>
