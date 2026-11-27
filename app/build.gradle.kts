@@ -19,7 +19,7 @@ android {
     defaultConfig {
         applicationId = "com.example.contactsv4"
         minSdk = 24
-        targetSdk = 34
+        targetSdk = 37
         versionCode = 1
         versionName = "4.0"
 
