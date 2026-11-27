@@ -30,7 +30,7 @@ précédentes un écran de **préférences**, l'affichage de la position d'un co
 | Élément | Technologie |
 | --- | --- |
 | Langage | Kotlin (compilation intégrée à AGP 9, JVM 17) |
-| Android | compileSdk 37 (minSdk 24, targetSdk 37) |
+| Android | compileSdk 37 (minSdk 24, targetSdk 36) |
 | Interface | XML + ViewBinding, Material Components |
 | Architecture | Une `MainActivity`, plusieurs fragments, `ViewModel` + `LiveData` |
 | Asynchronisme | Coroutines Kotlin (`Dispatchers.IO`) |
